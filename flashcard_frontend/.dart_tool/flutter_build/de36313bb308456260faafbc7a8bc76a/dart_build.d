@@ -1,0 +1,1 @@
+ /home/kavia/workspace/code-generation/studyflashcard-pro-313506-313518/flashcard_frontend/.dart_tool/flutter_build/de36313bb308456260faafbc7a8bc76a/dart_build_result.json: 
